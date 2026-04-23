@@ -1,0 +1,14 @@
+{
+  "name": "user-api",
+  "version": "1.0.0",
+  "description": "Simple user management API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "better-sqlite3": "^9.0.0",
+    "jsonwebtoken": "^8.5.1"
+  }
+}
