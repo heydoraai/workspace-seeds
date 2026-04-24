@@ -1,0 +1,61 @@
+date,product,category,quantity,unit_price,region,salesperson
+2025-01-05,Wireless Mouse,Electronics,12,29.99,Northeast,Alice Chen
+2025-01-05,Desk Lamp,Office Supplies,8,45.00,Southeast,Bob Martinez
+2025-01-08,USB-C Hub,Electronics,5,54.99,West,Carol Williams
+2025-01-10,Ergonomic Chair,Furniture,2,349.99,Northeast,Alice Chen
+2025-01-12,Mechanical Keyboard,Electronics,15,89.99,Midwest,David Kim
+2025-01-15,Notebook Pack,Office Supplies,30,12.50,Southeast,Bob Martinez
+2025-01-18,Monitor Stand,Furniture,7,79.99,West,Carol Williams
+2025-01-22,Webcam HD,Electronics,10,64.99,Northeast,Emily Torres
+2025-01-25,Whiteboard,Office Supplies,4,120.00,Midwest,David Kim
+2025-02-01,Wireless Mouse,Electronics,18,29.99,Southeast,Bob Martinez
+2025-02-03,Standing Desk,Furniture,3,499.99,West,Carol Williams
+2025-02-07,USB-C Hub,Electronics,9,54.99,Northeast,Alice Chen
+2025-02-10,Desk Lamp,Office Supplies,11,45.00,Midwest,David Kim
+2025-02-14,Bluetooth Speaker,Electronics,20,39.99,Southeast,Emily Torres
+2025-02-18,Filing Cabinet,Furniture,5,189.99,Northeast,Alice Chen
+2025-02-22,Mechanical Keyboard,Electronics,8,89.99,West,Carol Williams
+2025-02-25,Sticky Notes Pack,Office Supplies,50,5.99,Midwest,David Kim
+2025-03-01,Ergonomic Chair,Furniture,4,349.99,Southeast,Bob Martinez
+2025-03-05,Wireless Mouse,Electronics,22,29.99,West,Carol Williams
+2025-03-08,Webcam HD,Electronics,6,64.99,Northeast,Emily Torres
+2025-03-12,Monitor Stand,Furniture,10,79.99,Midwest,David Kim
+2025-03-15,Notebook Pack,Office Supplies,25,12.50,Southeast,Bob Martinez
+2025-03-18,USB-C Hub,Electronics,14,54.99,Northeast,Alice Chen
+2025-03-22,Standing Desk,Furniture,2,499.99,West,Carol Williams
+2025-03-25,Bluetooth Speaker,Electronics,16,39.99,Midwest,Emily Torres
+2025-04-02,Desk Lamp,Office Supplies,9,45.00,Southeast,Bob Martinez
+2025-04-05,Mechanical Keyboard,Electronics,11,89.99,Northeast,Alice Chen
+2025-04-10,Whiteboard,Office Supplies,6,120.00,West,Carol Williams
+2025-04-14,Wireless Mouse,Electronics,25,29.99,Midwest,David Kim
+2025-04-18,Filing Cabinet,Furniture,3,189.99,Southeast,Emily Torres
+2025-04-22,Ergonomic Chair,Furniture,5,349.99,Northeast,Alice Chen
+2025-04-25,Webcam HD,Electronics,13,64.99,West,Carol Williams
+2025-05-01,USB-C Hub,Electronics,7,54.99,Midwest,David Kim
+2025-05-05,Sticky Notes Pack,Office Supplies,40,5.99,Southeast,Bob Martinez
+2025-05-08,Standing Desk,Furniture,4,499.99,Northeast,Emily Torres
+2025-05-12,Bluetooth Speaker,Electronics,19,39.99,West,Carol Williams
+2025-05-15,Monitor Stand,Furniture,8,79.99,Midwest,David Kim
+2025-05-20,Notebook Pack,Office Supplies,35,12.50,Southeast,Bob Martinez
+2025-05-25,Mechanical Keyboard,Electronics,10,89.99,Northeast,Alice Chen
+2025-06-01,Wireless Mouse,Electronics,28,29.99,West,Carol Williams
+2025-06-05,Desk Lamp,Office Supplies,14,45.00,Midwest,David Kim
+2025-06-10,Ergonomic Chair,Furniture,6,349.99,Southeast,Emily Torres
+2025-06-15,USB-C Hub,Electronics,11,54.99,Northeast,Alice Chen
+2025-06-18,Whiteboard,Office Supplies,3,120.00,West,Carol Williams
+2025-06-22,Filing Cabinet,Furniture,4,189.99,Midwest,David Kim
+2025-06-25,Webcam HD,Electronics,9,64.99,Southeast,Bob Martinez
+2025-07-01,Bluetooth Speaker,Electronics,24,39.99,Northeast,Emily Torres
+2025-07-05,Standing Desk,Furniture,5,499.99,West,Carol Williams
+2025-07-10,Mechanical Keyboard,Electronics,13,89.99,Midwest,David Kim
+2025-07-15,Wireless Mouse,Electronics,20,29.99,Southeast,Bob Martinez
+2025-07-18,Sticky Notes Pack,Office Supplies,60,5.99,Northeast,Alice Chen
+2025-07-22,Monitor Stand,Furniture,6,79.99,West,Carol Williams
+2025-07-25,Desk Lamp,Office Supplies,10,45.00,Midwest,Emily Torres
+2025-08-01,USB-C Hub,Electronics,16,54.99,Southeast,Bob Martinez
+2025-08-05,Ergonomic Chair,Furniture,3,349.99,Northeast,Alice Chen
+2025-08-10,Notebook Pack,Office Supplies,28,12.50,West,Carol Williams
+2025-08-15,Webcam HD,Electronics,11,64.99,Midwest,David Kim
+2025-08-20,Bluetooth Speaker,Electronics,15,39.99,Southeast,Emily Torres
+2025-08-25,Standing Desk,Furniture,2,499.99,Northeast,Alice Chen
+2025-09-01,Wireless Mouse,Electronics,30,29.99,West,Carol Williams

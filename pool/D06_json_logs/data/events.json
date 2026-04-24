@@ -1,0 +1,30 @@
+{"timestamp": "2026-01-15T09:00:01Z", "event_type": "page_view", "user_id": "usr_1001", "metadata": {"page": "/home", "referrer": "https://google.com", "browser": "Chrome/120", "duration_ms": 3200}}
+{"timestamp": "2026-01-15T09:00:15Z", "event_type": "click", "user_id": "usr_1001", "metadata": {"element": "nav_products", "page": "/home"}}
+{"timestamp": "2026-01-15T09:00:32Z", "event_type": "page_view", "user_id": "usr_1001", "metadata": {"page": "/products", "referrer": "/home", "browser": "Chrome/120", "duration_ms": 8500}}
+{"timestamp": "2026-01-15T09:01:05Z", "event_type": "signup", "user_id": "usr_1042", "metadata": {"method": "email", "plan": "free", "source": "organic"}}
+{"timestamp": "2026-01-15T09:01:22Z", "event_type": "page_view", "user_id": "usr_1042", "metadata": {"page": "/onboarding", "browser": "Firefox/121", "duration_ms": 15200}}
+{"timestamp": "2026-01-15T09:02:01Z", "event_type": "error", "user_id": "usr_1015", "metadata": {"error_code": "E4001", "message": "Session expired", "page": "/dashboard"}}
+{"timestamp": "2026-01-15T09:02:30Z", "event_type": "purchase", "user_id": "usr_1001", "metadata": {"product_id": "prod_281", "amount": 49.99, "currency": "USD", "payment_method": "credit_card"}}
+{"timestamp": "2026-01-15T09:03:11Z", "event_type": "page_view", "user_id": "usr_1023", "metadata": {"page": "/pricing", "referrer": "https://twitter.com", "browser": "Safari/17", "duration_ms": 22100}}
+{"timestamp": "2026-01-15T09:03:45Z", "event_type": "click", "user_id": "usr_1023", "metadata": {"element": "btn_start_trial", "page": "/pricing"}}
+{"timestamp": "2026-01-15T09:04:02Z", "event_type": "signup", "user_id": "usr_1043", "metadata": {"method": "google_oauth", "plan": "trial", "source": "referral"}}
+{"timestamp": "2026-01-15T09:04:30Z", "event_type": "page_view", "user_id": "usr_1043", "metadata": {"page": "/dashboard", "browser": "Chrome/120"}}
+{"timestamp": "2026-01-15T09:05:01Z", "event_type": "error", "user_id": "usr_1023", "metadata": {"error_code": "E5002", "message": "Payment service unavailable"}}
+{"timestamp": "2026-01-15T09:05:22Z", "event_type": "page_view", "user_id": "usr_1008", "metadata": {"page": "/blog/getting-started", "referrer": "https://google.com", "browser": "Edge/120", "duration_ms": 45000}}
+{"timestamp": "2026-01-15T09:06:01Z", "event_type": "feature_use", "user_id": "usr_1043", "metadata": {"feature": "data_import", "status": "success", "rows_imported": 1250}}
+{"timestamp": "2026-01-15T09:06:45Z", "event_type": "click", "user_id": "usr_1008", "metadata": {"element": "cta_signup", "page": "/blog/getting-started"}}
+{"timestamp": "2026-01-15T09:07:10Z", "event_type": "purchase", "user_id": "usr_1023", "metadata": {"product_id": "plan_pro", "amount": 29.00, "currency": "USD", "payment_method": "paypal"}}
+{"timestamp": "2026-01-15T09:07:55Z", "event_type": "page_view", "user_id": "usr_1015", "metadata": {"page": "/login", "browser": "Chrome/120", "duration_ms": 5300}}
+{"timestamp": "2026-01-15T09:08:12Z", "event_type": "error", "user_id": "usr_1015", "metadata": {"error_code": "E4003", "message": "Invalid credentials", "page": "/login"}}
+{"timestamp": "2026-01-15T09:08:30Z", "event_type": "page_view", "user_id": "usr_1001", "metadata": {"page": "/account/orders", "referrer": "/products", "browser": "Chrome/120", "duration_ms": 4100}}
+{"timestamp": "2026-01-15T09:09:01Z", "event_type": "feature_use", "user_id": "usr_1001", "metadata": {"feature": "export_csv", "status": "success"}}
+{"timestamp": "2026-01-15T09:09:30Z", "event_type": "click", "user_id": "usr_1042", "metadata": {"element": "btn_upgrade", "page": "/onboarding"}}
+{"timestamp": "2026-01-15T09:10:05Z", "event_type": "purchase", "user_id": "usr_1042", "metadata": {"product_id": "plan_starter", "amount": 9.99, "currency": "USD", "payment_method": "credit_card"}}
+{"timestamp": "2026-01-15T09:10:45Z", "event_type": "page_view", "user_id": "usr_1050", "metadata": {"page": "/home", "referrer": "https://facebook.com", "browser": "Safari/17"}}
+{"timestamp": "2026-01-15T09:11:02Z", "event_type": "error", "metadata": {"error_code": "E5001", "message": "Database connection timeout", "service": "user-service"}}
+{"timestamp": "2026-01-15T09:11:30Z", "event_type": "page_view", "user_id": "usr_1050", "metadata": {"page": "/features", "referrer": "/home", "browser": "Safari/17", "duration_ms": 18700}}
+{"timestamp": "2026-01-15T09:12:01Z", "event_type": "feature_use", "user_id": "usr_1043", "metadata": {"feature": "chart_builder", "status": "error", "error_message": "Unsupported data format"}}
+{"timestamp": "2026-01-15T09:12:30Z", "event_type": "click", "user_id": "usr_1050", "metadata": {"element": "btn_contact_sales", "page": "/features"}}
+{"timestamp": "2026-01-15T09:13:01Z", "event_type": "page_view", "user_id": "usr_1015", "metadata": {"page": "/dashboard", "browser": "Chrome/120", "duration_ms": 9800}}
+{"timestamp": "2026-01-15T09:13:30Z", "event_type": "feature_use", "user_id": "usr_1015", "metadata": {"feature": "report_generate", "status": "success", "report_type": "monthly_summary"}}
+{"timestamp": "2026-01-15T09:14:01Z", "event_type": "page_view", "user_id": "usr_1001", "metadata": {"page": "/account/settings", "browser": "Chrome/120", "duration_ms": 6200}}

@@ -1,0 +1,36 @@
+respondent_id,age_group,department,q1_satisfaction,q2_recommendation,q3_open_text,submitted_at
+R001,25-34,Engineering,4,8,Great work-life balance and interesting projects.,2025-06-01 09:15:00
+R002,35-44,Marketing,3,6,Need better communication between teams.,2025-06-01 09:42:00
+R003,18-24,Engineering,5,9,Love the mentorship program and learning opportunities.,2025-06-01 10:05:00
+R004,45-54,Sales,2,4,Too many meetings cutting into productive time.,2025-06-01 10:30:00
+R005,25-34,HR,4,7,Good benefits package but office could use updating.,2025-06-01 11:00:00
+R006,35-44,Engineering,4,8,Flexible hours are a big plus.,2025-06-01 11:22:00
+R007,25-34,Marketing,3,5,Would appreciate more professional development budget.,2025-06-01 11:45:00
+R008,18-24,Sales,4,7,Supportive team environment.,2025-06-01 12:10:00
+R009,45-54,Engineering,5,9,Best company I have worked for in terms of technical challenge.,2025-06-01 13:00:00
+R010,35-44,Operations,2,3,Process improvements are needed desperately.,2025-06-01 13:25:00
+R011,25-34,Engineering,4,8,Remote work policy is excellent.,2025-06-01 13:50:00
+R012,55+,Sales,3,6,Good company but compensation could be more competitive.,2025-06-01 14:15:00
+R013,35-44,HR,4,7,Leadership is transparent and approachable.,2025-06-01 14:40:00
+R014,25-34,Marketing,2,4,Workload distribution is uneven across the team.,2025-06-01 15:05:00
+R015,18-24,Operations,3,5,Onboarding was smooth but ongoing training is lacking.,2025-06-01 15:30:00
+R016,45-54,Engineering,5,10,Cutting edge technology stack and great colleagues.,2025-06-02 08:30:00
+R017,25-34,Sales,3,6,Travel requirements are higher than expected.,2025-06-02 09:00:00
+R018,35-44,Engineering,4,8,Good culture but could improve on diversity initiatives.,2025-06-02 09:25:00
+R019,25-34,Operations,3,5,Need better tooling for day-to-day tasks.,2025-06-02 09:50:00
+R020,55+,Marketing,4,7,Stable company with good long-term prospects.,2025-06-02 10:15:00
+R021,18-24,Engineering,4,8,Hackathons and innovation days are amazing.,2025-06-02 10:40:00
+R022,35-44,Sales,2,4,Quota targets feel unrealistic this quarter.,2025-06-02 11:05:00
+R023,25-34,HR,5,9,Proud of the wellness programs we have introduced.,2025-06-02 11:30:00
+R024,45-54,Operations,3,5,Cross-department collaboration needs improvement.,2025-06-02 12:00:00
+R025,25-34,Engineering,4,7,Salary is fair and stock options are a nice bonus.,2025-06-02 13:00:00
+R026,35-44,Marketing,3,6,Brand direction is strong but execution is slow.,2025-06-02 13:25:00
+R027,18-24,Sales,4,7,Good entry-level opportunity with room to grow.,2025-06-02 13:50:00
+R028,25-34,Engineering,5,9,Autonomous teams and trust from management.,2025-06-02 14:15:00
+R029,45-54,HR,3,6,Benefits are good but PTO policy could be more generous.,2025-06-02 14:40:00
+R030,35-44,Operations,2,3,Legacy systems are slowing us down significantly.,2025-06-02 15:05:00
+R031,25-34,Engineering,4,8,CI/CD pipeline improvements have been game-changing.,2025-06-02 15:30:00
+R032,55+,Sales,3,5,Would like to see more recognition for long-term employees.,2025-06-03 09:00:00
+R033,18-24,Marketing,4,7,Creative freedom on campaigns is appreciated.,2025-06-03 09:25:00
+R034,35-44,Engineering,4,8,Technical debt is being addressed which is encouraging.,2025-06-03 09:50:00
+R035,25-34,Operations,3,6,Manager support is inconsistent across teams.,2025-06-03 10:15:00

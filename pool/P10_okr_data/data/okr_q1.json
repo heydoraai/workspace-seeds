@@ -1,0 +1,99 @@
+{
+  "period": "Q1 2026",
+  "team": "Platform Engineering",
+  "objectives": [
+    {
+      "id": "O1",
+      "title": "Improve platform reliability and performance",
+      "status": "on_track",
+      "key_results": [
+        {
+          "id": "O1-KR1",
+          "description": "Achieve 99.95% uptime for all production services",
+          "target": 99.95,
+          "current": 99.87,
+          "unit": "percent",
+          "status": "at_risk",
+          "notes": "Two unplanned outages in February impacted uptime; root causes addressed"
+        },
+        {
+          "id": "O1-KR2",
+          "description": "Reduce p95 API response time to under 200ms",
+          "target": 200,
+          "current": 185,
+          "unit": "ms",
+          "status": "on_track",
+          "notes": "Query optimization and caching improvements delivered in Sprint 4"
+        },
+        {
+          "id": "O1-KR3",
+          "description": "Reduce mean time to recovery (MTTR) to under 15 minutes",
+          "target": 15,
+          "current": 18,
+          "unit": "minutes",
+          "status": "at_risk",
+          "notes": "Runbook automation is in progress; expected to close the gap by end of Q2"
+        }
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Accelerate developer productivity and delivery speed",
+      "status": "on_track",
+      "key_results": [
+        {
+          "id": "O2-KR1",
+          "description": "Increase deployment frequency to 3 times per week",
+          "target": 3.0,
+          "current": 1.85,
+          "unit": "deployments_per_week",
+          "status": "behind",
+          "notes": "CI/CD pipeline improvements are underway; manual QA remains a bottleneck"
+        },
+        {
+          "id": "O2-KR2",
+          "description": "Reduce PR review turnaround time to under 4 hours",
+          "target": 4,
+          "current": 3.5,
+          "unit": "hours",
+          "status": "on_track",
+          "notes": "Review rota and automated checks reduced wait times significantly"
+        }
+      ]
+    },
+    {
+      "id": "O3",
+      "title": "Strengthen team engagement and knowledge sharing",
+      "status": "on_track",
+      "key_results": [
+        {
+          "id": "O3-KR1",
+          "description": "Achieve team satisfaction score of 4.5 or above",
+          "target": 4.5,
+          "current": 4.2,
+          "unit": "score_out_of_5",
+          "status": "at_risk",
+          "notes": "Tooling satisfaction (3.8) is dragging the average; upgrade plan approved"
+        },
+        {
+          "id": "O3-KR2",
+          "description": "Conduct 12 internal tech talks during the quarter",
+          "target": 12,
+          "current": 11,
+          "unit": "talks",
+          "status": "on_track",
+          "notes": "One talk postponed due to scheduling conflict; rescheduled for last week of Q1"
+        },
+        {
+          "id": "O3-KR3",
+          "description": "Onboard 3 new team members with structured 30-60-90 day plans",
+          "target": 3,
+          "current": 3,
+          "unit": "members",
+          "status": "on_track",
+          "notes": "All three new hires completed onboarding milestones on schedule"
+        }
+      ]
+    }
+  ]
+}

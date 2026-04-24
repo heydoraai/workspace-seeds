@@ -1,0 +1,45 @@
+{
+  "report_period": "Q1 2026",
+  "project_name": "Atlas Platform v2",
+  "team_size": 12,
+  "sprint_velocity": [
+    { "sprint": "Sprint 1", "planned": 34, "completed": 30 },
+    { "sprint": "Sprint 2", "planned": 36, "completed": 35 },
+    { "sprint": "Sprint 3", "planned": 38, "completed": 37 },
+    { "sprint": "Sprint 4", "planned": 38, "completed": 40 },
+    { "sprint": "Sprint 5", "planned": 40, "completed": 38 },
+    { "sprint": "Sprint 6", "planned": 42, "completed": 41 }
+  ],
+  "bugs": {
+    "found": 67,
+    "fixed": 58,
+    "open_critical": 2,
+    "open_major": 4,
+    "open_minor": 3
+  },
+  "deployment_frequency": {
+    "total_deployments": 24,
+    "average_per_week": 1.85,
+    "rollbacks": 2,
+    "failed_deployments": 1
+  },
+  "uptime_percentage": 99.87,
+  "mean_time_to_recovery_minutes": 18,
+  "team_satisfaction_score": {
+    "overall": 4.2,
+    "scale": 5,
+    "breakdown": {
+      "work_life_balance": 4.0,
+      "tooling": 3.8,
+      "team_collaboration": 4.5,
+      "management_support": 4.3
+    }
+  },
+  "key_milestones": [
+    { "name": "API v2 release", "target_date": "2026-01-31", "actual_date": "2026-02-03", "status": "completed_late" },
+    { "name": "Database migration", "target_date": "2026-02-15", "actual_date": "2026-02-14", "status": "completed_on_time" },
+    { "name": "Load testing phase", "target_date": "2026-03-01", "actual_date": "2026-02-28", "status": "completed_early" },
+    { "name": "Security audit", "target_date": "2026-03-15", "actual_date": "2026-03-15", "status": "completed_on_time" },
+    { "name": "Beta launch", "target_date": "2026-03-31", "actual_date": "2026-03-28", "status": "completed_early" }
+  ]
+}

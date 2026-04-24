@@ -1,0 +1,43 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,city,state,signup_date
+1001,John,Smith,john.smith@email.com,(555) 123-4567,1985-03-15,New York,NY,2024-01-15
+1002,JANE,DOE,jane.doe@email.com,555.234.5678,03/22/1990,Los Angeles,CA,01/20/2024
+1003,  Robert ,Johnson,robert.j@email.com,5553456789,1978-11-02,Chicago,IL,2024-02-01
+1004,maria,garcia,,555-456-7890,12/05/1992,Houston,TX,02/15/2024
+1005,James,WILLIAMS,james.w@email.com,(555) 567-8901,1988-07-19,Phoenix,AZ,2024-02-28
+1006,Jennifer,Brown,jennifer.b@email.com,555 678 9012,07/30/1995,Philadelphia,PA,03/01/2024
+1007,MICHAEL,jones,michael.jones@email.com,(555)789-0123,1982-09-11,San Antonio,TX,2024-03-10
+1008,Linda,Davis,,5558901234,1975-04-25,San Diego,CA,2024-03-15
+1009,David,  Miller,david.miller@email.com,555-901-2345,04/18/1991,Dallas,TX,03/22/2024
+1010,sarah,Wilson,SARAH.WILSON@EMAIL.COM,(555) 012-3456,1993-12-08,San Jose,CA,2024-04-01
+
+1012,Jessica,Taylor,jessica.t@email.com,555.234.5679,06/14/1987,Austin,TX,04/10/2024
+1013,  Daniel,Anderson,daniel.a@email.com,(555) 345-6780,1980-02-28,Jacksonville,FL,2024-04-15
+1014,KAREN,Thomas,,5554567891,08/09/1994,San Francisco,CA,04/20/2024
+1015,Christopher,Jackson,chris.jackson@email.com,555-567-8902,1986-05-03,Columbus,OH,2024-05-01
+1016,Nancy, WHITE ,nancy.w@email.com,(555)678-9013,1979-10-17,Fort Worth,TX,05/10/2024
+1017,matthew,Harris,matthew.harris@email.com,555 789 0124,11/25/1991,Charlotte,NC,2024-05-15
+1002,JANE,DOE,jane.doe@email.com,555.234.5678,03/22/1990,Los Angeles,CA,01/20/2024
+1018,Betty,Martin,betty.martin@email.com,(555) 890-1235,1983-01-30,Indianapolis,IN,2024-05-22
+1019,  STEVEN  ,thompson,steven.t@email.com,5559012346,07/07/1988,Seattle,WA,06/01/2024
+1020,Dorothy,Garcia,dorothy.g@email.com,555-012-3457,1976-08-14,Denver,CO,2024-06-10
+1021,Andrew,Martinez,,,(555) 123-4568,1992-11-21,Washington,DC,06/15/2024
+1022,MARGARET,robinson,margaret.r@email.com,555.234.5680,03/03/1985,Nashville,TN,2024-06-20
+1023,Joshua,Clark,joshua.clark@email.com,(555)345-6781,1990-06-09,El Paso,TX,2024-07-01
+1024,sandra,Rodriguez,SANDRA.R@email.com,555 456 7892,09/16/1987,Boston,MA,07/10/2024
+
+1026,Kenneth,Lee,kenneth.lee@email.com,(555) 678-9014,1981-04-02,Portland,OR,2024-07-20
+1027, ashley ,Walker,,5557890125,12/28/1993,Las Vegas,NV,07/25/2024
+1028,KEVIN,Hall,kevin.hall@email.com,555-890-1236,1984-07-11,Memphis,TN,2024-08-01
+1029,Donna,  Allen  ,donna.allen@email.com,(555)901-2347,05/20/1989,Louisville,KY,08/10/2024
+1030,brian,Young,brian.young@email.com,555.012.3458,1977-02-14,Baltimore,MD,2024-08-15
+1031,Carol,King,carol.king@email.com,(555) 123-4569,10/31/1991,Milwaukee,WI,08/22/2024
+1015,Christopher,Jackson,chris.jackson@email.com,555-567-8902,1986-05-03,Columbus,OH,2024-05-01
+1032,GEORGE,wright,george.w@email.com,5552345681,1983-08-06,Albuquerque,NM,2024-09-01
+1033,Ruth,Lopez,,555-345-6782,01/19/1996,Tucson,AZ,09/10/2024
+1034,  edward  ,Hill,edward.hill@email.com,(555)456-7893,1980-09-23,Fresno,CA,2024-09-15
+1035,Helen,Scott,HELEN.SCOTT@email.com,555 567 8903,06/07/1988,Sacramento,CA,09/22/2024
+1036,Jason,Green,,,(555) 678-9015,1974-03-12,Kansas City,MO,2024-10-01
+1037,Sharon,Adams,sharon.adams@email.com,555.789.0126,11/14/1992,Mesa,AZ,10/10/2024
+1038,TIMOTHY,Baker,timothy.b@email.com,(555)890-1237,1987-04-28,Atlanta,GA,2024-10-15
+1039,Laura,  gonzalez,laura.g@email.com,5559012348,08/02/1985,Omaha,NE,10/22/2024
+1040,Dennis,Nelson,dennis.n@email.com,555-012-3459,1979-12-16,Raleigh,NC,2024-11-01
